@@ -1,0 +1,27 @@
+# Python & Virtual Environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+ENV/
+
+# IDE & Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS metadata
+.DS_Store
+Thumbs.db
+
+# Archives & Large Generated Outputs
+*.zip
+extra/
+genetic_dbscan_outputs_copy/
+claude_regression_outputs/
+cropped/
+cropped_stage3/
+stage3_refined_outputs/
